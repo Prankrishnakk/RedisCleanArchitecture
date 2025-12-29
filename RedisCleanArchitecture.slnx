@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RedisClean.Application/RedisClean.Application.csproj" />
+  <Project Path="RedisClean.Domain/RedisClean.Domain.csproj" />
+  <Project Path="RedisClean.Infrastructure/RedisClean.Infrastructure.csproj" />
+  <Project Path="RedisCleanArchitecture/RedisCleanArchitecture.csproj" />
+</Solution>
